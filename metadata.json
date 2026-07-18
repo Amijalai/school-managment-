@@ -1,0 +1,6 @@
+{
+  "name": "University of Scholars Portal",
+  "description": "The official Academic Portal for the University of Scholars, Dhaka, featuring custom interfaces for Students, Faculty, and Admin. Includes schedules, grades, attendance tracking, tuition billing, direct messaging, Google Workspace integrations, and an AI Academic Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
